@@ -99,6 +99,7 @@ JNIEXPORT jint JNICALL Java_com_crystalgraphics_msdfgen_MSDFNative_nLoadGlyphByI
 JNIEXPORT jint JNICALL Java_com_crystalgraphics_msdfgen_MSDFNative_nGetGlyphIndex(JNIEnv*, jclass, jlong, jint, jintArray);
 JNIEXPORT jint JNICALL Java_com_crystalgraphics_msdfgen_MSDFNative_nGetKerning(JNIEnv*, jclass, jlong, jint, jint, jdoubleArray);
 JNIEXPORT jint JNICALL Java_com_crystalgraphics_msdfgen_MSDFNative_nGetKerningByIndex(JNIEnv*, jclass, jlong, jint, jint, jdoubleArray);
+JNIEXPORT jint JNICALL Java_com_crystalgraphics_msdfgen_MSDFNative_nSetFontVariations(JNIEnv*, jclass, jlong, jlong, jobjectArray, jfloatArray, jint);
 
 #ifdef __cplusplus
 }
