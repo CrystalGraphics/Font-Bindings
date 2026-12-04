@@ -210,15 +210,29 @@ com/crystalgraphics/harfbuzz/HBDirection
 com/crystalgraphics/harfbuzz/HBFont
   access public,final
   extends java/lang/Object
+  field public,static,final LAYERS I
+  field public,static,final PAINT I
+  field public,static,final PNG I
+  field public,static,final SVG I
   method public <init> (J)V
+  method public colourFormats ()I
   method public destroy ()V
+  method public drawGlyph (I)[F
   method public getNativePtr ()J
   method public getPpem ()[I
   method public getScale ()[I
+  method public glyphAdvance (I)I
+  method public glyphCount ()I
+  method public glyphExtents (I[I)Z
+  method public horizontalExtents ([I)Z
   method public isDestroyed ()Z
+  method public nominalGlyph (I)I
+  method public paintGlyph (III[I)Lcom/crystalgraphics/harfbuzz/HBPaintList;
+  method public palettes ()[I
   method public setPpem (II)V
   method public setScale (II)V
   method public setVariations ([Ljava/lang/String;[F)V
+  method public upem ()I
   method public,static createFromFile (Ljava/lang/String;)Lcom/crystalgraphics/harfbuzz/HBFont;
   method public,static createFromFile (Ljava/lang/String;I)Lcom/crystalgraphics/harfbuzz/HBFont;
   method public,static createFromMemory ([B)Lcom/crystalgraphics/harfbuzz/HBFont;
@@ -244,6 +258,30 @@ com/crystalgraphics/harfbuzz/HBGlyphPosition
   method public getYAdvance ()I
   method public getYOffset ()I
   method public toString ()Ljava/lang/String;
+com/crystalgraphics/harfbuzz/HBPaintList
+  access public,final
+  extends java/lang/Object
+  field public,static,final EXTEND_PAD I
+  field public,static,final EXTEND_REFLECT I
+  field public,static,final EXTEND_REPEAT I
+  field public,static,final FORMAT_BGRA I
+  field public,static,final FORMAT_PNG I
+  field public,static,final FORMAT_SVG I
+  field public,static,final IMAGE I
+  field public,static,final LINEAR I
+  field public,static,final POP_CLIP I
+  field public,static,final POP_GROUP I
+  field public,static,final POP_TRANSFORM I
+  field public,static,final PUSH_CLIP_GLYPH I
+  field public,static,final PUSH_CLIP_RECT I
+  field public,static,final PUSH_GROUP I
+  field public,static,final PUSH_TRANSFORM I
+  field public,static,final RADIAL I
+  field public,static,final SOLID I
+  field public,static,final SWEEP I
+  method public image (I)[B
+  method public isEmpty ()Z
+  method public ops ()[I
 com/crystalgraphics/harfbuzz/HBScript
   access public,final
   extends java/lang/Object

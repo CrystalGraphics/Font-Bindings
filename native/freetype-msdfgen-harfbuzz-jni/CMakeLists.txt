@@ -96,6 +96,7 @@ add_library(freetype_msdfgen_harfbuzz_jni SHARED
     # FreeType + HarfBuzz JNI sources
     ${CMAKE_CURRENT_SOURCE_DIR}/src/cpp/freetype_jni.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/cpp/harfbuzz_jni.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/cpp/hb_color_jni.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/cpp/integration.cpp
     # MSDFgen JNI source
     ${CMAKE_CURRENT_SOURCE_DIR}/src/cpp/msdfgen_jni.cpp

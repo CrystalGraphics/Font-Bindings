@@ -192,9 +192,7 @@ JNIEXPORT void JNICALL Java_com_crystalgraphics_harfbuzz_HBBuffer_nClearContents
 
 JNIEXPORT jlong JNICALL Java_com_crystalgraphics_harfbuzz_HBFont_nCreateFromFile
   (JNIEnv *env, jclass, jstring jFilePath, jint faceIndex) {
-    const char *filePath = env->GetStringUTFChars(jFilePath, NULL);
-    hb_blob_t *blob = hb_blob_create_from_file(filePath);
-    env->ReleaseStringUTFChars(jFilePath, filePath);
+    hb_blob_t *blob = hb_blob_create_from_file(utf8Of(env, jFilePath).c_str());
 
     if (hb_blob_get_length(blob) == 0) {
         hb_blob_destroy(blob);
