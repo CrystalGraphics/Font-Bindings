@@ -2,7 +2,7 @@
 
 ## What This Is
 
-JNI bindings for **FreeType** (font loading), **HarfBuzz** (text shaping), and **MSDFgen** (SDF generation), compiled into a single native shared library (`freetype_msdfgen_harfbuzz_jni`) per platform using **Zig as a cross-compiler**.
+JNI bindings for **FreeType** (font loading), **HarfBuzz** (text shaping), **MSDFgen** (SDF generation) and **OTS** (the font sanitiser, `OTSSanitizer`), compiled into a single native shared library (`freetype_msdfgen_harfbuzz_jni`) per platform using **Zig as a cross-compiler**.
 
 ## Build System Architecture
 
@@ -26,7 +26,7 @@ native/                    — Native source trees (local sources, overrides, gi
 | `nativeBuild.cOptLevel` | `-O2` | C/C++ optimization level |
 | `nativeBuild.cDebugLevel` | `-g0` | Debug info level |
 | `nativeBuild.cppStandard` | `-std=c++11` | C++ standard |
-| `nativeBuild.libraries` | `freetype,harfbuzz,msdfgen,jni` | Ordered library list (build order = dependency order) |
+| `nativeBuild.libraries` | `freetype,harfbuzz,msdfgen,zlib,brotli,woff2,ots,jni` | Ordered library list (build order = dependency order) |
 
 ### Per-Library Properties
 

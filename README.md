@@ -127,6 +127,7 @@ See [docs/BUILD_NATIVES.md](docs/BUILD_NATIVES.md) for FreeType+HarfBuzz and [do
 - **FreeType** 2.13.2 (statically linked)
 - **HarfBuzz** 8.3.0 (statically linked)
 - **MSDFgen** v1.13 (statically linked)
+- **OTS** 9.2.0, with **woff2**, **Brotli** 1.1.0 (decoder) and **zlib** 1.3.1 (statically linked): `OTSSanitizer`
 - **Java** 8+
 - No LWJGL 3.x dependency
 
@@ -138,7 +139,7 @@ See [docs/BUILD_NATIVES.md](docs/BUILD_NATIVES.md) for FreeType+HarfBuzz and [do
 
 ## License
 
-MIT License. FreeType is FTL/GPL2. HarfBuzz is MIT. MSDFgen is MIT.
+MIT License. FreeType is FTL/GPL2. HarfBuzz is MIT. MSDFgen is MIT. OTS is BSD-3-Clause; woff2 and Brotli are MIT; zlib is under its own licence.
 
 Two upstream files are replaced at build time, from `native/freetype-msdfgen-harfbuzz-jni/overrides/`:
 FreeType's `src/base/ftsystem.c` (a Windows file stream) and msdfgen's `ext/import-font.cpp`
