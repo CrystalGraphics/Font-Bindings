@@ -555,6 +555,10 @@ com/crystalgraphics/msdfgen/examples/PerformanceExample
   extends java/lang/Object
   method public <init> ()V
   method public,static main ([Ljava/lang/String;)V
+com/crystalgraphics/ots/OTSSanitizer
+  access public,final
+  extends java/lang/Object
+  method public,static sanitize ([BI)[B
 com/crystalgraphics/text/FreeTypeHarfBuzzIntegration
   access public,final
   extends java/lang/Object
